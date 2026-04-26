@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: 'Work Sans', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+body {
+  .sidebar {
+    width: 280px;
+    min-height: 100vh;
+  }
+
+  .scroll-container {
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 6px;
+  }
+  .input-label {
+    font-size: 14px !important;
+  }
+}
+
+input, select, textarea {
+  font-family: 'Work Sans', sans-serif;
+  border-radius: 0% !important
+}
+
+.form-control:focus {
+  border-color: #7041a3;
+  box-shadow: none;
+}
